@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="236" viewBox="0 0 860 236" role="img" aria-label="ConvertPro Header">
+  <defs>
+    <linearGradient id="rbg-convertpro" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF9F7"/>
+      <stop offset="100%" stop-color="#F3F0EA"/>
+    </linearGradient>
+    <linearGradient id="rg-convertpro" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <radialGradient id="ra-convertpro" cx="15%" cy="20%" r="55%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="rc-convertpro"><rect x="1" y="1" width="858" height="234" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#rc-convertpro)">
+    <rect width="860" height="236" fill="url(#rbg-convertpro)"/>
+    <rect width="860" height="236" fill="url(#ra-convertpro)"/>
+    <rect x="0" y="0" width="860" height="3" fill="url(#rg-convertpro)"/>
+
+    <g transform="translate(56, 72)">
+      <rect x="-26" y="-26" width="52" height="52" rx="13" fill="#FFFFFF" stroke="url(#rg-convertpro)" stroke-width="1.8"/>
+      <text x="0" y="10" text-anchor="middle" fill="#14161D" font-size="26" font-weight="900" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Noto Sans JP', sans-serif">変</text>
+    </g>
+
+    <text x="102" y="66" fill="#14161D" font-size="31" font-weight="900" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Noto Sans JP', sans-serif">ConvertPro</text>
+    <text x="102" y="92" fill="#52586A" font-size="13" font-weight="500" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Noto Sans JP', sans-serif">Fast Browser-First File &amp; Format Conversion Toolkit</text>
+    <text x="102" y="110" fill="#52586A" font-size="13" font-weight="500" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Noto Sans JP', sans-serif"></text>
+
+    <g transform="translate(30, 148)">
+      <rect width="212" height="30" rx="9" fill="#FFFFFF" stroke="#CFC8B8" stroke-width="1"/>
+      <circle cx="15" cy="15" r="3.5" fill="#38BDF8">
+        <animate attributeName="opacity" values="0.35;1;0.35" dur="2.2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="27" y="19" fill="#14161D" font-size="10.5" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace">biki76/convertpro</text>
+    </g>
+    <g transform="translate(250, 148)">
+      <rect width="74" height="30" rx="9" fill="#38BDF8" fill-opacity="0.14" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
+      <text x="37" y="19" text-anchor="middle" fill="#38BDF8" font-size="9.5" font-weight="800" letter-spacing="0.9" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace">PUBLIC</text>
+    </g>
+
+    
+      <g transform="translate(524, 120)">
+        <circle r="28" fill="#F5F2EC" stroke="#E4DFD5" stroke-width="3.5"/>
+        <circle r="28" fill="none" stroke="url(#rg-convertpro)" stroke-width="3.5" stroke-linecap="round"
+                transform="rotate(-90)" stroke-dasharray="176" stroke-dashoffset="176">
+          <animate attributeName="stroke-dashoffset" from="176" to="7" dur="1.4s" begin="0.00s" fill="freeze"/>
+        </circle>
+        <text x="0" y="4" text-anchor="middle" fill="#14161D" font-size="10.5" font-weight="800" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace">Fast</text>
+        <text x="0" y="46" text-anchor="middle" fill="#52586A" font-size="9.5" font-weight="700" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Noto Sans JP', sans-serif">In-Browser</text>
+      </g>
+      <g transform="translate(606, 120)">
+        <circle r="28" fill="#F5F2EC" stroke="#E4DFD5" stroke-width="3.5"/>
+        <circle r="28" fill="none" stroke="url(#rg-convertpro)" stroke-width="3.5" stroke-linecap="round"
+                transform="rotate(-90)" stroke-dasharray="176" stroke-dashoffset="176">
+          <animate attributeName="stroke-dashoffset" from="176" to="8" dur="1.4s" begin="0.18s" fill="freeze"/>
+        </circle>
+        <text x="0" y="4" text-anchor="middle" fill="#14161D" font-size="10.5" font-weight="800" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace">TS</text>
+        <text x="0" y="46" text-anchor="middle" fill="#52586A" font-size="9.5" font-weight="700" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Noto Sans JP', sans-serif">Type-Safe</text>
+      </g>
+      <g transform="translate(688, 120)">
+        <circle r="28" fill="#F5F2EC" stroke="#E4DFD5" stroke-width="3.5"/>
+        <circle r="28" fill="none" stroke="url(#rg-convertpro)" stroke-width="3.5" stroke-linecap="round"
+                transform="rotate(-90)" stroke-dasharray="176" stroke-dashoffset="176">
+          <animate attributeName="stroke-dashoffset" from="176" to="10" dur="1.4s" begin="0.36s" fill="freeze"/>
+        </circle>
+        <text x="0" y="4" text-anchor="middle" fill="#14161D" font-size="10.5" font-weight="800" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace">Clean</text>
+        <text x="0" y="46" text-anchor="middle" fill="#52586A" font-size="9.5" font-weight="700" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Noto Sans JP', sans-serif">Minimal UI</text>
+      </g>
+      <g transform="translate(770, 120)">
+        <circle r="28" fill="#F5F2EC" stroke="#E4DFD5" stroke-width="3.5"/>
+        <circle r="28" fill="none" stroke="url(#rg-convertpro)" stroke-width="3.5" stroke-linecap="round"
+                transform="rotate(-90)" stroke-dasharray="176" stroke-dashoffset="176">
+          <animate attributeName="stroke-dashoffset" from="176" to="7" dur="1.4s" begin="0.54s" fill="freeze"/>
+        </circle>
+        <text x="0" y="4" text-anchor="middle" fill="#14161D" font-size="10.5" font-weight="800" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace">Mobile</text>
+        <text x="0" y="46" text-anchor="middle" fill="#52586A" font-size="9.5" font-weight="700" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Noto Sans JP', sans-serif">Responsive</text>
+      </g>
+  </g>
+  <rect x="1" y="1" width="858" height="234" rx="18" fill="none" stroke="#CFC8B8" stroke-width="1.2"/>
+</svg>
